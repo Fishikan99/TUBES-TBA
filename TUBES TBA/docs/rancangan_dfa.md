@@ -1,4 +1,4 @@
-# Spesifikasi Lexical Analyzer (Arsitektur Multi-DFA)
+# Rancangan DFA (Lexical Analyzer)
 
 Pada tahap analisis leksikal, setiap potongan *lexeme* yang dihasilkan oleh proses *Split* akan dievaluasi secara beruntun melewati tujuh mesin otomata hingga ditemukan kecocokan. Mesin DFA pertama yang berhenti pada *accepting state* akan langsung menetapkan jenis token bagi *lexeme* tersebut. Apabila ketujuh mesin tidak ada yang menerima, sistem menghentikan proses dan menampilkan keluaran `Syntax Error`[cite: 3, 4].
 
