@@ -1,0 +1,1 @@
+skor_akhir = (poin1 - 25) / bonus + 100;
